@@ -25,7 +25,7 @@
     "js-sha1": "^0.6.0",
     "jspdf": "^2.3.1",
     "material-table": "^1.69.3",
-    "mocha": "^8.4.0",
+    "mocha": "^11.8.0",
     "npm": "^7.12.1",
     "password-validator": "^5.1.1",
     "react": "^17.0.2",
